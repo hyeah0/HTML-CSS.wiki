@@ -26,9 +26,8 @@ git
       git add index.html <파일 하나만 올리고 싶을때>
    3. git status <깃에 추가할 수 있는 파일 생략가능>
    4. git commit -m "first commit" <"파일명 ex)최종본, 최종본-수정">
-   5. git remote add origin git@~~ <- 연결링크 복사 후 붙여넣기 
-   6. git remote -v
-   7. git push origin master
+   5. git remote -v
+   6. git push origin master
    
  
    
